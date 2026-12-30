@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.14](https://github.com/georust/earcut/compare/v0.4.13...v0.4.14) - 2026-12-30
+
+### Other
+
+- share the hole block index across coordinate types ([#63](https://github.com/georust/earcut/pull/63))
+- share ring nodes and link operations across coordinate types ([#62](https://github.com/georust/earcut/pull/62))
+- move Delaunay refinement into a private module ([#61](https://github.com/georust/earcut/pull/61))
+- name scan modes and exercise both sides of the current thresholds ([#60](https://github.com/georust/earcut/pull/60))
+- add shrinkable polygon properties, fuzzing and Miri reuse checks ([#59](https://github.com/georust/earcut/pull/59))
+- cover reflex index rebuilds and degenerate inputs ([#57](https://github.com/georust/earcut/pull/57))
+
 ## [0.4.13](https://github.com/georust/earcut/compare/v0.4.12...v0.4.13) - 2026-12-24
 
 ### Added
